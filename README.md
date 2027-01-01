@@ -15,6 +15,10 @@ Both HTML files are the original standalone releases, preserved byte-for-byte. D
 
 NEOWASSO v2 includes the four city layers, 28 districts, the Trinity of Perspectives, the Living Reptend Oracle and cross-world portal to LUMEN. The standalone LUMEN edition is preserved separately.
 
+## Culinary canon
+
+- [The Reptend Shared Table](canon/shared-table-menu.json) — a new Prime Bean Café signature special, with optional shared dining across NEOWASSO and LUMEN. This menu data is intended for the next playable integration; the preserved standalone releases remain unchanged.
+
 ## License
 
 Original software: MIT, see [LICENSE](LICENSE). Third-party software and separate media rights are noted in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

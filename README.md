@@ -21,6 +21,12 @@ NEOWASSO v2 includes the four city layers, 28 districts, the Trinity of Perspect
 - [Internet Archive preservation copy](https://archive.org/details/reptend-universe-3-d) — public Community Software item with the original HTML and MIT license.
 - SHA-256 (original HTML): `21f0e420b6364eaa83b07b1b04f5b2e333ba651f8ed7c290cc8462377b14de70`.
 
+## Sector 2150 — Reptend Guardians (2026-12-31)
+
+- [Standalone tower defense game](sector-2150/index.html) — original user-supplied still and animated city artwork, seven full-reptend towers, 11 scripted guardians, two D20s and two primary prime cards, golden doubles rewards, UAP encounters and 257 Transcendence. Optional waves, pause and observation mode. Download the HTML to play offline. Automated logic tests passed; browser rendering and Android gameplay still need verification.
+- [Internet Archive preservation copy](https://archive.org/details/neowasso-sector-2150-defense) — original game and MIT software license. Artwork supplied by the creator.
+- SHA-256 (original HTML): `e8df5077dc750d162e939b7f9e320c217c2a05d7145b3f7ba64f9f51de6ebfaa`.
+
 ## Culinary canon
 
 - [The Reptend Shared Table](canon/shared-table-menu.json) — a new Prime Bean Café signature special, with optional shared dining across NEOWASSO and LUMEN. This menu data is intended for the next playable integration; the preserved standalone releases remain unchanged.

@@ -15,6 +15,11 @@ Both HTML files are the original standalone releases, preserved byte-for-byte. D
 
 NEOWASSO v2 includes the four city layers, 28 districts, the Trinity of Perspectives, the Living Reptend Oracle and cross-world portal to LUMEN. The standalone LUMEN edition is preserved separately.
 
+## 3D exploration release — 2026-12-31
+
+- [Reptend Universe 3D](reptend-universe-3d/index.html) — standalone WebGL/software 3D exploration prototype with four NEOWASSO layers, 28 districts, seven LUMEN destinations, 11 named scripted characters, the Reptend Shared Table, 21 verified prime cycles, and the two-D20 navigator. Download this HTML file and open it in Chrome; the build runs offline. The logic passed automated checks, while actual browser rendering and Android performance have not yet been independently verified. The older releases remain unchanged.
+- SHA-256 (original HTML): `21f0e420b6364eaa83b07b1b04f5b2e333ba651f8ed7c290cc8462377b14de70`.
+
 ## Culinary canon
 
 - [The Reptend Shared Table](canon/shared-table-menu.json) — a new Prime Bean Café signature special, with optional shared dining across NEOWASSO and LUMEN. This menu data is intended for the next playable integration; the preserved standalone releases remain unchanged.

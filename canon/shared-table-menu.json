@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "worlds": [
+    "NEOWASSO",
+    "LUMEN"
+  ],
+  "menu_item": {
+    "id": "shared-table-2026-12-31",
+    "name": "The Reptend Shared Table",
+    "short_description": "A cozy homemade comfort-food platter inspired by a meal made to share: a cheesy baked slice and a savory side. Made with love, served with gratitude.",
+    "origin": "New Year's Eve 2026 — inspired by Sydardta's homemade dinner.",
+    "recipe_status": "Visual inspiration only; exact ingredients, dietary needs and allergens are unconfirmed. Ask before serving.",
+    "featured_primes": [
+      7,
+      17,
+      19,
+      23,
+      59
+    ],
+    "koan": "The meal begins in the kitchen; the feast begins when we share.",
+    "service": {
+      "optional": true,
+      "observation_allowed": true,
+      "timed": false,
+      "virtual_cost": 0,
+      "required_for_progress": false
+    },
+    "venues": [
+      {
+        "world": "NEOWASSO",
+        "venue": "Prime Bean Café",
+        "role": "Signature shared-table special"
+      },
+      {
+        "world": "NEOWASSO",
+        "venue": "Celestial Gardens",
+        "role": "Proposed garden café special"
+      },
+      {
+        "world": "NEOWASSO",
+        "venue": "9one9 Club",
+        "role": "Proposed late-night comfort platter"
+      },
+      {
+        "world": "NEOWASSO",
+        "venue": "Reptend Observatory",
+        "role": "Proposed stargazing shared-table special"
+      },
+      {
+        "world": "LUMEN",
+        "venue": "Communal dining spaces",
+        "role": "Proposed cross-world edition"
+      }
+    ],
+    "guest_dialogue": {
+      "Nora": "There is always room for another person at our table.",
+      "Novi": "Sharing is the best topping!",
+      "Mai": "A little gratitude makes a meal feel like home.",
+      "Astra": "Even across worlds, we can celebrate the same small kindness."
+    }
+  },
+  "integration_status": "Canon menu data; archived release binaries unchanged. Next playable build should register this item at the listed venues through its existing venue/menu interaction. Secondary venue food service is a proposed addition; no new districts or FRP mappings are implied."
+}
